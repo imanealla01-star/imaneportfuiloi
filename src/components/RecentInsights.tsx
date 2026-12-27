@@ -20,7 +20,7 @@ export default function RecentInsights() {
         </ScrollReveal>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {blogPosts.map((post, index) => (
+          {blogPosts.slice(0, 3).map((post, index) => (
             <ScrollReveal key={post.id} delay={index * 150}>
               <article
                 className="group relative bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-2"
@@ -78,7 +78,7 @@ export default function RecentInsights() {
 
                 {/* Full-card link overlay */}
                 <Link
-                  href={`#${post.slug}`}
+                  href={`/blog/${post.slug}`}
                   className="absolute inset-0"
                   aria-label={`Lire : ${post.title}`}
                 />
