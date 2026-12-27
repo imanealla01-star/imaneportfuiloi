@@ -114,10 +114,10 @@ export default function Hero() {
                 {/* Image container */}
                 <div className="relative w-72 h-96 sm:w-80 sm:h-[440px] lg:w-96 lg:h-[520px] rounded-3xl overflow-hidden shadow-2xl">
                   <Image
-                    src="/images/portrait-imane1.png"
+                    src="/images/portrait-imane2.jpg"
                     alt="Imane Alla — Doctorante en sociologie et développement social"
                     fill
-                    className="object-cover"
+                    className="object-cover object-top"
                     priority
                     sizes="(max-width: 640px) 288px, (max-width: 1024px) 320px, 384px"
                   />
